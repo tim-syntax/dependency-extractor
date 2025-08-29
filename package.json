@@ -1,0 +1,56 @@
+{
+  "name": "dependency-extractor",
+  "version": "1.0.0",
+  "description": "A comprehensive Node.js tool for extracting, analyzing, and downloading npm package dependencies and metadata",
+  "main": "src/index.js",
+  "bin": {
+    "dependency-extractor": "./src/index.js",
+    "fetch-modules": "./src/fetch-modules.js",
+    "module-downloader": "./src/module-downloader.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "fetch": "node src/fetch-modules.js",
+    "extract": "node src/index.js",
+    "download": "node src/module-downloader.js",
+    "test": "node tests/",
+    "test:coverage": "node tests/ --coverage",
+    "lint": "eslint src/ tests/",
+    "lint:fix": "eslint src/ tests/ --fix",
+    "docs": "jsdoc src/ -d docs/",
+    "clean": "rimraf npm_packages/",
+    "build": "npm run lint && npm test",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "dependencies",
+    "package",
+    "extractor",
+    "analyzer",
+    "downloader",
+    "metadata",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "jsdoc": "^4.0.0",
+    "rimraf": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tim-syntax/dependency-extractor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tim-syntax/dependency-extractor/issues"
+  },
+  "homepage": "https://github.com/tim-syntax/dependency-extractor#readme"
+}
